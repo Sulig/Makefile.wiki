@@ -1,0 +1,7 @@
+# Principal:
+
+** Antes de continuar! -> El idioma principal de la guia sera Español, pero algunas paginas incluidas en los links estan en Ingles.
+
+### Links:
+- https://www.gnu.org/software/make/manual/make.html
+- https://www.youtube.com/watch?v=jI2n8jofuRg&list=PLTd5ehIj0goOrqKZPvq1Np-8PUFcQSSm-
