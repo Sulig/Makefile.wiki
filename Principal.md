@@ -1,4 +1,4 @@
-# Welcome to the Makefile wiki!
+# Makefile wiki:
 
 ### See the Manual of the Makefile:
 - https://www.gnu.org/software/make/manual/make.html
