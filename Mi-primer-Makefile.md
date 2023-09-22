@@ -13,7 +13,8 @@ Ya tenemos la primera regla, pero esta depende de archivos.o, si estos no existe
     main.o: main.c
         gcc -c main.c
 
-~! -> Podriamos añadir mas "reglas" para cada .o, pero no es lo mas aconsejable, ya que esto se conoce como: **Reglas Implicitas**
+~! -> Podriamos añadir mas "reglas" para cada .o, pero no es lo mas aconsejable. 
+<br /> Ya que esto se conoce como: **Reglas Implicitas**
 <br /> **Vease: **
 
 <br /> Por ultimo, para ejecutar nuestra regla, llamaremos a 'make' desde una terminal y despues de make le añadiremos el nombre de nuestra regla:
