@@ -3,7 +3,7 @@
 <p> Para empezar, deveriamos tener un archivo llamado "Makefile". !~ Son aceptables los nombres: "GNUmakefile", "makefile" y "Makefile"
 <br /> Una vez dentro, podemos escribir nuestra primera "regla":
 
-    #Esto compila el "programa"
+    #Esto compila "programa"
     programa: main.o #Reemplaza esto por tus archivos .o o por otra "Dependencia"
         gcc -o main.o #Mas todas las dependencias de esta regla.
 
@@ -16,6 +16,15 @@ Ya tenemos la primera regla, pero esta depende de archivos.o, si estos no existe
 ~! -> Podriamos añadir mas "reglas" para cada .o, pero no es lo mas aconsejable. 
 <br /> Ya que esto se conoce como: **Reglas Implicitas**
 <br /> *Vease: (En Processo)*
+***
+Nuestro Makefile quedaria algo asi:
+
+    #Esto compila "programa"
+    programa: main.o
+        gcc -o main.o
+
+    main.o: main.c
+        gcc -c main.c
 
 <br /> Por ultimo, para ejecutar nuestra regla, llamaremos a 'make' desde una terminal y despues de make le añadiremos el nombre de nuestra regla:
 
