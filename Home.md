@@ -1,5 +1,4 @@
-# Principal:
-
+# Principal
 ** Antes de continuar!<br /> -> El idioma principal de la guia sera Español, pero algunas paginas incluidas en los links estan en Ingles.
 
 ## Indice:
