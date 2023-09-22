@@ -5,8 +5,7 @@
 ## Indice:
 1. Bases: https://github.com/Sulig/Makefile/wiki/1.-Bases
 2. Mi primer Makefile: https://github.com/Sulig/Makefile/wiki/2.-Mi-primer-Makefile
-3. Variables en Makefile: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile
- + Reglas implicitas
+3. Variables en Makefile + Reglas implicitas: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile
 
 ## Recursos:
 - https://www.gnu.org/software/make/
