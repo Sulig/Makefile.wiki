@@ -1,5 +1,5 @@
-## Que es un Makefile y para que sirve?
-* Recurso Externo: https://youtu.be/jI2n8jofuRg?si=EczjNjvO0ChlgAmT (GNU Make – 1. ¿Por qué usar Make?)
+## Makefile, que es y para que sirve:
+* Recurso Externo: https://youtu.be/jI2n8jofuRg?si=EczjNjvO0ChlgAmT <br /> (GNU Make – 1. ¿Por qué usar Make?)
 <p> Usualmente para compilar y ejecutar cualquier archivo.c, escrivimos en la terminal:</p>
  
     gcc archivo.c
@@ -13,8 +13,8 @@ Por lo tanto, escriviriamos las instrucciones para compilar y ejecutar en el Mak
 <hr width="750px"/>
 
 ## Estructura de un Makefile:
-* Recurso Externo: https://youtu.be/ZjdHm0LEUnM?si=SQLeVWWn-vibS43p (GNU Make – 2. Reglas, objetivos, dependencias)
-<p>En un Makefile podemos escribir lo que se conocen como "objetivos".<br />
+* Recurso Externo: https://youtu.be/ZjdHm0LEUnM?si=SQLeVWWn-vibS43p <br /> (GNU Make – 2. Reglas, objetivos, dependencias)
+<p> En un Makefile podemos escribir lo que se conocen como "objetivos".<br />
 
     objetivo: dependencias #(Si es necesario)
         instrucción #Siempre precedida por una tabulación
