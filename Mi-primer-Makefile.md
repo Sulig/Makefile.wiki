@@ -1,5 +1,5 @@
 ## Empezar a crear el Makefile:
-* Recurso Externo: https://youtu.be/sHaL9td9hW8?si=WSDMyyUyp_wFAX2R <br /> (GNU Make – 3. Mi primer Makefile)
+* Recurso Externo: https://youtu.be/sHaL9td9hW8?si=WSDMyyUyp_wFAX2R <br /> GNU Make – 3. Mi primer Makefile
 <p> Para empezar, deveriamos tener un archivo llamado "Makefile". !~ Son aceptables los nombres: "GNUmakefile", "makefile" y "Makefile"
 <br /> Una vez dentro, podemos escribir nuestra primera "regla":
 
@@ -51,4 +51,4 @@ Hay un tipo de "reglas" que pueden escrivirse sin dependencias, quiza solo con e
 
 <br /> *.PHONY -> Vease en: (En Processo)*
 ***
-~> Siguiente: 
+~> Siguiente: https://github.com/Sulig/Makefile/wiki/Variables-en-Makefile
