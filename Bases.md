@@ -5,7 +5,7 @@
     gcc archivo.c
     ./a.out
 
-<p> Pero podemos hacer este proceso mucho mas corto con las "instrucciones" de un Makefile.<br />
+<p> Pero podemos hacer este proceso mucho mas corto con las "reglas" de un Makefile.<br />
 Por lo tanto, escriviriamos las instrucciones para compilar y ejecutar en el Makefile, y lego desde la terminal podemos poner simplemente:</p>
 
     make
@@ -14,7 +14,7 @@ Por lo tanto, escriviriamos las instrucciones para compilar y ejecutar en el Mak
 
 ## Estructura de un Makefile:
 * Recurso Externo: https://youtu.be/ZjdHm0LEUnM?si=SQLeVWWn-vibS43p <br /> (GNU Make – 2. Reglas, objetivos, dependencias)
-<p> En un Makefile podemos escribir lo que se conocen como "objetivos".<br />
+<p> En un Makefile podemos escribir lo que se conocen como "reglas".<br />
 
     objetivo: dependencias #(Si es necesario)
         instrucción #Siempre precedida por una tabulación
@@ -32,7 +32,8 @@ Por ejemplo: <br />
         gcc -o *.o #Esto crearia un a.out a partir de todos los archivos *.o
 
 ! Como a.out depende de los *.o, cuando estos cambien, se deveria crear a.out a base de los nuevos *.o <br />
-** Postdata: podemos crear tambien otro objetivo que nos compile los *.o a partir de los *.c <br />
+*Postdata: podemos crear tambien otro objetivo que nos compile los arc.o a partir de los arc.c*
+<br />
 
 Las posibles "instrucciones" son todas las que podrías hacer normalmente en una terminal.<br />
 Por ejemplo: <br />
@@ -42,3 +43,5 @@ Por ejemplo: <br />
 
 **! -> Para hacer comentarios se utiliza #**
 <hr width="750px"/>
+
+~> Siguiente: https://github.com/Sulig/Makefile/wiki/Mi-primer-Makefile
