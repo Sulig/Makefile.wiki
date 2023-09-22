@@ -33,7 +33,7 @@ Nuestro Makefile quedaria algo asi:
 En nuestra terminal podremos ver que se crea "main.o" y luego "programa"
 <br /> ~! Podemos llamar simplemente a 'make' sin especificar ninguna regla, y automaticamente ejecutara la primera regla que se encuentre en el Makefile.
 ***
-### Reglas ficticias o sin dependencias:
+### Reglas ficticias o sin dependencias
 Hay un tipo de "reglas" que pueden escrivirse sin dependencias, quiza solo con el objetivo de borrar todos los .o una vez ya no los necissitemos:
 
     clean:
