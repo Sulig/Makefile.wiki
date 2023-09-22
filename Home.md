@@ -9,8 +9,8 @@
 2. Mi primer Makefile: https://github.com/Sulig/Makefile/wiki/2.-Mi-primer-Makefile
   - Empezar a crear Makefile: https://github.com/Sulig/Makefile/wiki/2.-Mi-primer-Makefile#empezar-a-crear-el-makefile
   - Reglas sin dependencias: https://github.com/Sulig/Makefile/wiki/2.-Mi-primer-Makefile#reglas-ficticias-o-sin-dependencias
-3. Variables en Makefile + Reglas implicitas: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile
-  -
+3. Variables en Makefile: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile
+  - Variables: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#como-escrivir-variables-y-usarlas-dentro-de-tu-makefile
   -
   -
 
