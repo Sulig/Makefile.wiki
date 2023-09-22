@@ -9,6 +9,7 @@
 4. Reglas implícitas: https://github.com/Sulig/Makefile/wiki/4.-Reglas-impl%C3%ADcitas
 
 ## Recursos:
+- https://www.gnu.org/software/make/
 - https://www.gnu.org/software/make/manual/make.html
 - https://www.youtube.com/watch?v=jI2n8jofuRg&list=PLTd5ehIj0goOrqKZPvq1Np-8PUFcQSSm-
 - https://www.makigas.es/
