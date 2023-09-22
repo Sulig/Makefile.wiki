@@ -11,7 +11,7 @@
   - Reglas sin dependencias: https://github.com/Sulig/Makefile/wiki/2.-Mi-primer-Makefile#reglas-ficticias-o-sin-dependencias
 3. Variables en Makefile: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile
   - Variables: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#como-escrivir-variables-y-usarlas-dentro-de-tu-makefile
-  -
+  - Usarlas dentro del Makefile: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#declarar-variables
   -
 
 ## Recursos:
