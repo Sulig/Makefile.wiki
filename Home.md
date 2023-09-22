@@ -13,7 +13,7 @@
   - Variables: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#como-escrivir-variables-y-usarlas-dentro-de-tu-makefile
   - Usarlas dentro del Makefile: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#declarar-variables
   - Mas sobre variables: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#mas-sobre-variables
-  - Reglas Implicitas: 
+  - Reglas Implicitas: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#reglas-impl%C3%ADcitas
 
 ## Recursos:
 - https://www.gnu.org/software/make/
