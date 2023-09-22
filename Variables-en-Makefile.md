@@ -53,3 +53,51 @@ Si llamaramos a 'y' en una instruccion, podriamos ver "hola Adios"
     echo hola Adios
     hola Adios
 
+*Postdata: el '@' dentro de una instruccion sirve para "no mostrar en si" la ejecucion en la terminal*
+Por lo tanto, si no queremos que nos enseñe que 'make' esta ejecutando "echo hola", escriviremos '@' delante de la instruccion, tal que asi:
+
+    llamar:
+        @echo: $(x)
+        @echo: $(y)
+
+-> Salida: 
+
+    hola
+    hola Adios
+
+***
+### Variables Recursivas y Expansivas:
+**Recursivas**
+<br /> Esto es mejor verlo con un ejemplo:
+
+    x = hola
+    y = $(x) Adios
+    x = Adios
+
+    llamar:
+        @echo: $(x)
+        @echo: $(y)
+
+-> Salida: 
+
+    Adios
+    Adios Adios
+
+**Expansivas**
+<br /> Expande el valor de 'y' con la primera definicion de 'x':
+
+    x = hola
+    y ::= $(x) Adios
+    x = Adios
+
+    llamar:
+        @echo: $(x)
+        @echo: $(y)
+
+-> Salida: 
+
+    Adios
+    hola Adios
+
+***
+~> Siguiente:
