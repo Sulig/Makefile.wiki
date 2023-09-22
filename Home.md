@@ -15,7 +15,7 @@
   - Mas sobre variables: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#mas-sobre-variables
   - Variables Recursivas y Expansivas: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#variables-recursivas-y-expansivas
   - Reglas Implicitas: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#reglas-impl%C3%ADcitas
-4. Mas cosas a tener en cuenta: https://github.com/Sulig/Makefile/wiki/4.-Mas-cosas-a-tener-en-cuenta
+4. Mas aspectos utiles: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles
 
 ## Recursos:
 - https://www.gnu.org/software/make/
