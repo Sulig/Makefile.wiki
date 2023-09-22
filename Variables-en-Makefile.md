@@ -34,7 +34,7 @@ El codigo podria quedaria algo asi:
         gcc -c main.c
 
 ***
-### Mas sobre variables
+## Mas sobre variables
 Podemos agregar variables dentro de otras variables, como por ejemplo:
 
     x = hola
