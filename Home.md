@@ -19,6 +19,7 @@
   - Variables Automaticas: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles#patrones-y-variables-automa%CC%81ticas
   - Dividir lineas: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles#como-dividir-lineas
   - Ejecutar Makefiles de otra carpeta: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles#ejecutar-makefiles-de-otra-carpeta
+5. Otras Utilidades: https://github.com/Sulig/Makefile/wiki/5.-Otras-Utilidades
 
 ## Recursos:
 - https://www.gnu.org/software/make/
