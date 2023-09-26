@@ -16,6 +16,7 @@
   - Reglas Implicitas: https://github.com/Sulig/Makefile/wiki/3.-Variables-en-Makefile#reglas-impl%C3%ADcitas
 4. Mas aspectos utiles: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles
   - Recompilar dependencias: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles#recompilar-dependencias
+  - Variables Automaticas: https://github.com/Sulig/Makefile/wiki/4.-Mas-aspectos-utiles#patrones-y-variables-automa%CC%81ticas
 
 ## Recursos:
 - https://www.gnu.org/software/make/
