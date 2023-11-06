@@ -26,3 +26,4 @@
 - https://www.gnu.org/software/make/manual/make.html
 - https://www.youtube.com/watch?v=jI2n8jofuRg&list=PLTd5ehIj0goOrqKZPvq1Np-8PUFcQSSm-
 - https://www.makigas.es/
+- https://github.com/DGIIMUnderground/DGIIM1/blob/master/C1/FS/Apuntes/Practicas/Makefiles.md
